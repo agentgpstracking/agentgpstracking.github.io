@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <script>
+      /* GitHub Pages SPA restore: the multi-project 404.html redirects deep links
+         such as /gps-wala-v2/products to /gps-wala-v2/?p=%2Fproducts(&query)#hash.
+         Restore the original route before React Router mounts. */
+      (function () {
+        try {
+          var params = new URLSearchParams(window.location.search);
+          if (!params.has('p')) return;
+          var decoded = params.get('p') || '/';
+          if (decoded.charAt(0) !== '/') decoded = '/' + decoded;
+          params.delete('p');
+          var rest = params.toString();
+          var base = '/gps-wala-v2/';
+          var baseWithoutTrailingSlash = base.replace(/\/$/, '');
+          var path = decoded === '/' ? baseWithoutTrailingSlash + '/' : baseWithoutTrailingSlash + decoded;
+          window.history.replaceState(null, '', path + (rest ? '?' + rest : '') + window.location.hash);
+        } catch (e) {}
+      })();
+    </script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#8B001D" />
+    <meta name="robots" content="noindex, nofollow, noarchive" />
+    <title>GPS WALA — Complete Digital Transport &amp; Logistics Ecosystem</title>
+    <meta
+      name="description"
+      content="GPS WALA — Complete Digital Transport & Logistics Ecosystem Company. Vehicle Telematics, DRISHTI-140 AIS-140, Government Compliance, Transport Fintech, Enterprise Software, and Integrated Ecosystems."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="GPS WALA" />
+    <meta property="og:title" content="GPS WALA — Complete Digital Transport & Logistics Ecosystem" />
+    <meta
+      property="og:description"
+      content="Complete Digital Transport & Logistics Ecosystem Company — Telematics, DRISHTI-140 AIS-140, Government Compliance, Transport Fintech, Enterprise Software, and FleetZen."
+    />
+    <meta property="og:image" content="/gps-wala-v2/brand/logo-header.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" type="image/png" href="/gps-wala-v2/brand/favicon-32x32.png" />
+    <link rel="manifest" href="/gps-wala-v2/manifest.webmanifest" />
+    <link rel="alternate" type="text/markdown" title="LLM Summary" href="/gps-wala-v2/llms.txt" />
+    <link rel="alternate" type="text/markdown" title="LLM Full Index" href="/gps-wala-v2/llms-full.txt" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('gpswala_v2_theme');
+          var theme = saved === 'dark' || saved === 'light' ? saved : 'light';
+          document.documentElement.setAttribute('data-theme', theme);
+        } catch (e) {}
+      })();
+    </script>
+    <script type="module" crossorigin src="/gps-wala-v2/assets/index-CYBU_I3o.js"></script>
+    <link rel="modulepreload" crossorigin href="/gps-wala-v2/assets/react-vendor-CsS1trmv.js">
+    <link rel="modulepreload" crossorigin href="/gps-wala-v2/assets/mui-vendor-DJvhZygM.js">
+    <link rel="modulepreload" crossorigin href="/gps-wala-v2/assets/mui-icons-vendor-jVB3pF92.js">
+    <link rel="modulepreload" crossorigin href="/gps-wala-v2/assets/motion-vendor-7QTUNaNX.js">
+    <link rel="modulepreload" crossorigin href="/gps-wala-v2/assets/three-vendor-PntE9imk.js">
+    <link rel="stylesheet" crossorigin href="/gps-wala-v2/assets/index-BMCAyogl.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
