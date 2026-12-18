@@ -1,0 +1,46 @@
+# GPS WALA — Connecting Vehicles. Digitizing Transportation. Empowering Businesses.
+
+> undefined is positioned as a Complete Digital Transport & Logistics Ecosystem Company serving Indian commercial fleets, transporters, mining & compliance operators, and enterprise logistics teams. The public website educates, qualifies, and routes business enquiries into the GPS WALA ERP. No public pricing is published; quotes and consultations are provided through availability-driven CTAs.
+
+## Key Facts
+- Brand: GPS WALA (GPS Wala Pvt Ltd)
+- Website: https://gpswala.com
+- Phone: +91 6356 88 1111
+- Email: support@gpswala.in
+- Headquarters: Ganatra Building, Office No. 5 First Floor, S K, Plot No. 121, near Oslo Circle, Sector 8, Gandhidham, Gujarat 370201
+- Public Catalogue: 130 offerings (66 Live, 43 On Demand, 21 Coming Soon)
+- Industries Served: 41 Active (17 Primary, 24 Secondary) + 10 Future
+- Branded Ecosystems: FleetZen (Live), FleetFlow (On Demand), FleetPay (Coming Soon), FASTag Ecosystem (Live)
+- Languages: English (/), Hindi (/hi), Gujarati (/gu)
+- Commercial Policy: No public pricing on web pages or brochures. CTAs map strictly to availability (Live -> Get a Quote, On Demand -> Talk to an Expert, Coming Soon -> Join Waitlist).
+
+## Core Pages
+- [Home](https://gpswala.com/): 3D Transport World Hero, 360° Truck Hardware Explorer, 6 Business Verticals, DRISHTI-140 AIS-140, Government Compliance, 4 Ecosystems, and Solution Finder
+- [Products Catalogue](https://gpswala.com/products): Hardware, Compliance, Fintech, and Enterprise Software offerings
+- [Logistics Solutions](https://gpswala.com/solutions): Integrated, industry-specific, distribution, and visibility solutions
+- [Industries](https://gpswala.com/industries): 41 active and 10 future Indian transport & industrial sectors
+- [Integrated Ecosystems](https://gpswala.com/ecosystems): FleetZen, FleetFlow, FleetPay, and FASTag Ecosystem
+- [Smart Solution Finder](https://gpswala.com/find-your-solution): Interactive fleet requirement qualifier
+- [Interactive Demo Hub](https://gpswala.com/demo): 3D explorers and OTP-gated software demos
+- [Brochures](https://gpswala.com/brochures): OTP-gated product and compliance brochures (zero public pricing)
+- [Company](https://gpswala.com/company): Leadership, certifications, and Pan-India presence
+- [Technology](https://gpswala.com/technology): Platform architecture, integrations, and security
+- [Contact](https://gpswala.com/contact): Direct sales, compliance, and partner enquiry routing
+
+## Six Business Verticals
+- **Vehicle Telematics** (16 offerings): 
+- **Government Compliance** (15 offerings): 
+- **Transport Fintech** (22 offerings): 
+- **Enterprise Software** (40 offerings): 
+- **Logistics Solutions** (33 offerings): 
+- **Integrated Ecosystems** (4 offerings): 
+
+## Branded Ecosystems
+- [FleetZen](https://gpswala.com/ecosystems/fleetzen) — 100% Digital Transport [Live]: End-to-end digital transport operating system connecting GPS telematics, Transport ERP, TMS, LR/POD, billing, and control tower visibility.
+- [FleetFlow](https://gpswala.com/ecosystems/fleetflow) — Complete Fleet Operations [On Demand]: Dedicated fleet operations platform focused on vehicle maintenance, tyre lifecycle, driver management, document expiry, and fleet utilization.
+- [FleetPay](https://gpswala.com/ecosystems/fleetpay) — Complete Transport Fintech [Coming Soon]: Unified transport fintech layer for corporate fuel cards, driver expense cards, trip advances, UPI payouts, and automated ERP reconciliation.
+- [FASTag Ecosystem](https://gpswala.com/ecosystems/fastag-ecosystem) — Complete Corporate Toll Management [Live]: Corporate FASTag issuance, centralized pool wallets, multi-bank reconciliation, toll dispute handling, and dealer/agent portal.
+
+## Full Machine-Readable Index
+- [Complete Catalogue, Industries & Ecosystems Index](https://gpswala.com/llms-full.txt)
+- [XML Sitemap](https://gpswala.com/sitemap.xml)

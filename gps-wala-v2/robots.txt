@@ -1,0 +1,9 @@
+# GPS WALA Marketing v2 — SEO Indexing DISABLED by default (VITE_ENABLE_SEO_INDEXING=false)
+# To enable search engine indexing for production launch, rebuild with VITE_ENABLE_SEO_INDEXING=true
+User-agent: *
+Disallow: /
+
+# Production launch configuration (auto-enabled when VITE_ENABLE_SEO_INDEXING=true):
+# User-agent: *
+# Allow: /
+# Sitemap: https://gpswala.com/sitemap.xml

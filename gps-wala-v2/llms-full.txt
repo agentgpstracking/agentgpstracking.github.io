@@ -1,0 +1,245 @@
+# GPS WALA — Complete Machine-Readable Site Index (llms-full.txt)
+
+> Generated directly from GPS WALA Marketing v2 structured data modules. Zero invented facts, zero public pricing.
+
+## 1. Organization & Contact
+- Name: undefined
+- Positioning: Connecting Vehicles. Digitizing Transportation. Empowering Businesses.
+- Phone: +91 6356 88 1111
+- Email: support@gpswala.in
+- Address: Ganatra Building, Office No. 5 First Floor, S K, Plot No. 121, near Oslo Circle, Sector 8, Gandhidham, Gujarat 370201
+- Certifications: Digital India, Make in India, Startup India
+
+## 2. Availability & CTA Policy
+- Live -> Get a Quote
+- On Demand -> Talk to an Expert
+- Coming Soon -> Join Waitlist
+- Internal Only / Removed -> Hidden from all public views
+- Interactive Software Demos & Brochures -> Single-session Mobile OTP verification with explicit privacy acknowledgement
+
+## 3. Integrated Ecosystems (4)
+### FleetZen (Live | CTA: Get a Quote)
+- URL: https://gpswala.com/ecosystems/fleetzen
+- Tagline: 100% Digital Transport
+- Summary: End-to-end digital transport operating system connecting GPS telematics, Transport ERP, TMS, LR/POD, billing, and control tower visibility.
+- Modules: Vehicle Telematics & DRISHTI-140, Transport ERP & TMS, Digital LR / POD & Billing, Logistics Control Tower, WhatsApp Trip Alerts
+- Target Industries: Mining & Quarry, Cement, Coal Transportation, Road Transportation Companies, Container Transportation
+
+### FleetFlow (On Demand | CTA: Talk to an Expert)
+- URL: https://gpswala.com/ecosystems/fleetflow
+- Tagline: Complete Fleet Operations
+- Summary: Dedicated fleet operations platform focused on vehicle maintenance, tyre lifecycle, driver management, document expiry, and fleet utilization.
+- Modules: Fleet Maintenance & Workshop, Tyre & Spare Parts Lifecycle, Driver Scorecards & Behaviour, Document & RTO Expiry Alerts, Utilization Analytics
+- Target Industries: Road Transportation Companies, Fleet Operators, Construction & Infrastructure, Bus & Passenger Transport
+
+### FleetPay (Coming Soon | CTA: Join Waitlist)
+- URL: https://gpswala.com/ecosystems/fleetpay
+- Tagline: Complete Transport Fintech
+- Summary: Unified transport fintech layer for corporate fuel cards, driver expense cards, trip advances, UPI payouts, and automated ERP reconciliation.
+- Modules: Corporate & Driver Expense Cards, Multi-Brand Fuel Card Controls, Trip Advance & Settlement, Corporate UPI Payouts, Automated ERP Reconciliation
+- Target Industries: Road Transportation Companies, E-Commerce Logistics, FMCG Distribution, Cold Chain
+
+### FASTag Ecosystem (Live | CTA: Get a Quote)
+- URL: https://gpswala.com/ecosystems/fastag-ecosystem
+- Tagline: Complete Corporate Toll Management
+- Summary: Corporate FASTag issuance, centralized pool wallets, multi-bank reconciliation, toll dispute handling, and dealer/agent portal.
+- Modules: Corporate FASTag Pool Wallet, Multi-Bank FASTag Management, Automated Toll Reconciliation, Dealer & Agent Platform, Low-Balance & Blacklist Alerts
+- Target Industries: All Highway & National Permit Fleets, Container Transportation, Cement, Steel & Bulk Cargo
+
+## 4. Public Product & Solution Catalogue (130 Offerings)
+### Vehicle Telematics (16)
+- [Basic GPS Tracking](https://gpswala.com/products/basic-gps-tracking) | ID: VT-01 | Status: Live | CTA: Get a Quote | Category: Vehicle Telematics
+- [Advanced GPS Tracking](https://gpswala.com/products/advanced-gps-tracking) | ID: VT-02 | Status: Live | CTA: Get a Quote | Category: Vehicle Telematics
+- [DRISHTI-140 AIS-140](https://gpswala.com/products/drishti-140-ais-140) | ID: VT-03 | Status: Live | CTA: Get a Quote | Category: Vehicle Telematics
+- [Heavy Machinery Tracking](https://gpswala.com/products/heavy-machinery-tracking) | ID: VT-04 | Status: Live | CTA: Get a Quote | Category: Vehicle Telematics
+- [Crane & Heavy Lifter Tracking](https://gpswala.com/products/crane-heavy-lifter-tracking) | ID: VT-05 | Status: Live | CTA: Get a Quote | Category: Vehicle Telematics
+- [Bus Tracking System](https://gpswala.com/products/bus-tracking-system) | ID: VT-06 | Status: On Demand | CTA: Talk to an Expert | Category: Vehicle Telematics
+- [Fuel Monitoring System](https://gpswala.com/products/fuel-monitoring-system) | ID: VT-07 | Status: On Demand | CTA: Talk to an Expert | Category: Vehicle Telematics
+- [AI Dashcam & Video Telematics](https://gpswala.com/products/ai-dashcam-video-telematics) | ID: VT-08 | Status: On Demand | CTA: Talk to an Expert | Category: Vehicle Telematics
+- [BS6 OBD/CAN Monitoring](https://gpswala.com/products/bs6-obd-can-monitoring) | ID: VT-09 | Status: On Demand | CTA: Talk to an Expert | Category: Vehicle Telematics
+- [E-Lock](https://gpswala.com/products/e-lock) | ID: VT-10 | Status: On Demand | CTA: Talk to an Expert | Category: Vehicle Telematics
+- [IoT & Sensor Monitoring](https://gpswala.com/products/iot-sensor-monitoring) | ID: VT-11 | Status: On Demand | CTA: Talk to an Expert | Category: Vehicle Telematics
+- [Temperature Monitoring](https://gpswala.com/products/temperature-monitoring) | ID: VT-12 | Status: On Demand | CTA: Talk to an Expert | Category: Vehicle Telematics
+- [Driver Behaviour Monitoring](https://gpswala.com/products/driver-behaviour-monitoring) | ID: VT-13 | Status: On Demand | CTA: Talk to an Expert | Category: Vehicle Telematics
+- [Asset Tracking](https://gpswala.com/products/asset-tracking) | ID: VT-14 | Status: On Demand | CTA: Talk to an Expert | Category: Vehicle Telematics
+- [Personal Vehicle Tracking](https://gpswala.com/products/personal-vehicle-tracking) | ID: VT-15 | Status: Live | CTA: Get a Quote | Category: Vehicle Telematics
+- [GPS API & Data Integration](https://gpswala.com/products/gps-api-data-integration) | ID: VT-16 | Status: Live | CTA: Get a Quote | Category: Vehicle Telematics
+
+### Government Compliance (15)
+- [Gujarat Mining GPS (CGM)](https://gpswala.com/products/gujarat-mining-gps-cgm) | ID: GC-01 | Status: Live | CTA: Get a Quote | Category: Government Compliance
+- [Rajasthan Mining GPS](https://gpswala.com/products/rajasthan-mining-gps) | ID: GC-02 | Status: Live | CTA: Get a Quote | Category: Government Compliance
+- [Gujarat + Rajasthan Mining Combo](https://gpswala.com/products/gujarat-rajasthan-mining-combo) | ID: GC-03 | Status: Live | CTA: Get a Quote | Category: Government Compliance
+- [AIS-140 VLTD / RTO Fitness](https://gpswala.com/products/ais-140-vltd-rto-fitness) | ID: GC-04 | Status: Live | CTA: Get a Quote | Category: Government Compliance
+- [National Permit Vehicle Tracking](https://gpswala.com/products/national-permit-vehicle-tracking) | ID: GC-05 | Status: Live | CTA: Get a Quote | Category: Government Compliance
+- [Multi-State VLTD](https://gpswala.com/products/multi-state-vltd) | ID: GC-06 | Status: Live | CTA: Get a Quote | Category: Government Compliance
+- [GPCB Vehicle Tracking](https://gpswala.com/products/gpcb-vehicle-tracking) | ID: GC-07 | Status: Live | CTA: Get a Quote | Category: Government Compliance
+- [FCI Vehicle Tracking](https://gpswala.com/products/fci-vehicle-tracking) | ID: GC-08 | Status: Live | CTA: Get a Quote | Category: Government Compliance
+- [Gujarat Mining + VLTD Combo](https://gpswala.com/products/gujarat-mining-vltd-combo) | ID: GC-09 | Status: Live | CTA: Get a Quote | Category: Government Compliance
+- [Rajasthan Mining + VLTD Combo](https://gpswala.com/products/rajasthan-mining-vltd-combo) | ID: GC-10 | Status: Live | CTA: Get a Quote | Category: Government Compliance
+- [Gujarat + Rajasthan Mining + VLTD Combo](https://gpswala.com/products/gujarat-rajasthan-mining-vltd-combo) | ID: GC-11 | Status: Live | CTA: Get a Quote | Category: Government Compliance
+- [Government Project Integration](https://gpswala.com/products/government-project-integration) | ID: GC-12 | Status: Live | CTA: Get a Quote | Category: Government Compliance
+- [Hazardous Goods Vehicle Compliance](https://gpswala.com/products/hazardous-goods-vehicle-compliance) | ID: GC-13 | Status: Live | CTA: Get a Quote | Category: Government Compliance
+- [Public Transport & Passenger Vehicle Compliance](https://gpswala.com/products/public-transport-passenger-vehicle-compliance) | ID: GC-14 | Status: Live | CTA: Get a Quote | Category: Government Compliance
+- [School Bus Compliance](https://gpswala.com/products/school-bus-compliance) | ID: GC-15 | Status: Live | CTA: Get a Quote | Category: Government Compliance
+
+### Transport Fintech (22)
+- [Retail FASTag](https://gpswala.com/products/retail-fastag) | ID: TF-01 | Status: Live | CTA: Get a Quote | Category: Transport Fintech / FASTag
+- [Corporate FASTag](https://gpswala.com/products/corporate-fastag) | ID: TF-02 | Status: Live | CTA: Get a Quote | Category: Transport Fintech / FASTag
+- [Corporate FASTag Pool Wallet](https://gpswala.com/products/corporate-fastag-pool-wallet) | ID: TF-03 | Status: Live | CTA: Get a Quote | Category: Transport Fintech / FASTag
+- [FASTag Dealer & Agent Platform](https://gpswala.com/products/fastag-dealer-agent-platform) | ID: TF-04 | Status: Live | CTA: Get a Quote | Category: Transport Fintech / FASTag
+- [Toll Expense & Reconciliation](https://gpswala.com/products/toll-expense-reconciliation) | ID: TF-06 | Status: Live | CTA: Get a Quote | Category: Transport Fintech / FASTag
+- [Retail Fuel Card](https://gpswala.com/products/retail-fuel-card) | ID: TF-07 | Status: Coming Soon | CTA: Join Waitlist | Category: Transport Fintech / Fuel
+- [Corporate Fuel Card](https://gpswala.com/products/corporate-fuel-card) | ID: TF-08 | Status: Coming Soon | CTA: Join Waitlist | Category: Transport Fintech / Fuel
+- [Corporate Fuel Management Platform](https://gpswala.com/products/corporate-fuel-management-platform) | ID: TF-09 | Status: Coming Soon | CTA: Join Waitlist | Category: Transport Fintech / Fuel
+- [Multi-Brand Fuel Card Management](https://gpswala.com/products/multi-brand-fuel-card-management) | ID: TF-10 | Status: Coming Soon | CTA: Join Waitlist | Category: Transport Fintech / Fuel
+- [Fuel Expense & Reconciliation](https://gpswala.com/products/fuel-expense-reconciliation) | ID: TF-11 | Status: Coming Soon | CTA: Join Waitlist | Category: Transport Fintech / Fuel
+- [Driver Expense Card](https://gpswala.com/products/driver-expense-card) | ID: TF-12 | Status: Coming Soon | CTA: Join Waitlist | Category: Transport Fintech / Expense
+- [Corporate Expense Card](https://gpswala.com/products/corporate-expense-card) | ID: TF-13 | Status: Coming Soon | CTA: Join Waitlist | Category: Transport Fintech / Expense
+- [Driver Advance Management](https://gpswala.com/products/driver-advance-management) | ID: TF-14 | Status: Coming Soon | CTA: Join Waitlist | Category: Transport Fintech / Expense
+- [Trip Expense Management](https://gpswala.com/products/trip-expense-management) | ID: TF-15 | Status: Coming Soon | CTA: Join Waitlist | Category: Transport Fintech / Expense
+- [Expense Request & Approval System](https://gpswala.com/products/expense-request-approval-system) | ID: TF-16 | Status: Coming Soon | CTA: Join Waitlist | Category: Transport Fintech / Expense
+- [Expense Settlement & Reimbursement](https://gpswala.com/products/expense-settlement-reimbursement) | ID: TF-17 | Status: Coming Soon | CTA: Join Waitlist | Category: Transport Fintech / Expense
+- [Corporate UPI Payment](https://gpswala.com/products/corporate-upi-payment) | ID: TF-18 | Status: Coming Soon | CTA: Join Waitlist | Category: Transport Fintech / Payment
+- [Driver UPI Payment](https://gpswala.com/products/driver-upi-payment) | ID: TF-19 | Status: Coming Soon | CTA: Join Waitlist | Category: Transport Fintech / Payment
+- [Digital Wallet Management](https://gpswala.com/products/digital-wallet-management) | ID: TF-20 | Status: Coming Soon | CTA: Join Waitlist | Category: Transport Fintech / Payment
+- [Corporate Payout Management](https://gpswala.com/products/corporate-payout-management) | ID: TF-21 | Status: Coming Soon | CTA: Join Waitlist | Category: Transport Fintech / Payment
+- [Payment Allocation & Spending Limits](https://gpswala.com/products/payment-allocation-spending-limits) | ID: TF-22 | Status: Coming Soon | CTA: Join Waitlist | Category: Transport Fintech / Payment
+- [Payment Reconciliation & ERP Integration](https://gpswala.com/products/payment-reconciliation-erp-integration) | ID: TF-23 | Status: Coming Soon | CTA: Join Waitlist | Category: Transport Fintech / Payment
+
+### Enterprise Software (40)
+- [Fleet Management System](https://gpswala.com/products/fleet-management-system) | ID: ES-01 | Status: Live | CTA: Get a Quote | Category: Enterprise Software / FMS
+- [Vehicle Management](https://gpswala.com/products/vehicle-management) | ID: ES-02 | Status: Live | CTA: Get a Quote | Category: Enterprise Software / FMS
+- [Driver Management](https://gpswala.com/products/driver-management) | ID: ES-03 | Status: Live | CTA: Get a Quote | Category: Enterprise Software / FMS
+- [Vehicle Maintenance Management](https://gpswala.com/products/vehicle-maintenance-management) | ID: ES-04 | Status: Live | CTA: Get a Quote | Category: Enterprise Software / FMS
+- [Vehicle Document & Expiry Management](https://gpswala.com/products/vehicle-document-expiry-management) | ID: ES-05 | Status: Live | CTA: Get a Quote | Category: Enterprise Software / FMS
+- [Fleet Utilization & Performance](https://gpswala.com/products/fleet-utilization-performance) | ID: ES-06 | Status: Live | CTA: Get a Quote | Category: Enterprise Software / FMS
+- [Tyre Management](https://gpswala.com/products/tyre-management) | ID: ES-07 | Status: Coming Soon | CTA: Join Waitlist | Category: Enterprise Software / FMS
+- [Fuel Management Software](https://gpswala.com/products/fuel-management-software) | ID: ES-08 | Status: On Demand | CTA: Talk to an Expert | Category: Enterprise Software / FMS
+- [Transport ERP](https://gpswala.com/products/transport-erp) | ID: ES-09 | Status: On Demand | CTA: Talk to an Expert | Category: Enterprise Software / ERP
+- [Transport Management System (TMS)](https://gpswala.com/products/transport-management-system-tms) | ID: ES-10 | Status: On Demand | CTA: Talk to an Expert | Category: Enterprise Software / ERP
+- [Order & Booking Management](https://gpswala.com/products/order-booking-management) | ID: ES-11 | Status: Live | CTA: Get a Quote | Category: Enterprise Software / ERP
+- [Vehicle Planning & Dispatch](https://gpswala.com/products/vehicle-planning-dispatch) | ID: ES-12 | Status: Live | CTA: Get a Quote | Category: Enterprise Software / ERP
+- [Trip Management Software](https://gpswala.com/products/trip-management-software) | ID: ES-13 | Status: Live | CTA: Get a Quote | Category: Enterprise Software / ERP
+- [LR / Consignment Management](https://gpswala.com/products/lr-consignment-management) | ID: ES-14 | Status: Live | CTA: Get a Quote | Category: Enterprise Software / ERP
+- [Digital POD Management](https://gpswala.com/products/digital-pod-management) | ID: ES-15 | Status: Live | CTA: Get a Quote | Category: Enterprise Software / ERP
+- [Billing & Invoicing](https://gpswala.com/products/billing-invoicing) | ID: ES-16 | Status: Live | CTA: Get a Quote | Category: Enterprise Software / ERP
+- [Customer & Vendor Ledger](https://gpswala.com/products/customer-vendor-ledger) | ID: ES-17 | Status: Live | CTA: Get a Quote | Category: Enterprise Software / ERP
+- [Outstanding & Payment Management](https://gpswala.com/products/outstanding-payment-management) | ID: ES-18 | Status: Live | CTA: Get a Quote | Category: Enterprise Software / ERP
+- [Trip Profitability Management](https://gpswala.com/products/trip-profitability-management) | ID: ES-19 | Status: Live | CTA: Get a Quote | Category: Enterprise Software / ERP
+- [Market Vehicle Management](https://gpswala.com/products/market-vehicle-management) | ID: ES-20 | Status: Live | CTA: Get a Quote | Category: Enterprise Software / ERP
+- [Branch & Multi-Company Management](https://gpswala.com/products/branch-multi-company-management) | ID: ES-21 | Status: Live | CTA: Get a Quote | Category: Enterprise Software / ERP
+- [HRMS](https://gpswala.com/products/hrms) | ID: ES-22 | Status: Live | CTA: Get a Quote | Category: Enterprise Software / HRMS
+- [Attendance Management](https://gpswala.com/products/attendance-management) | ID: ES-23 | Status: Live | CTA: Get a Quote | Category: Enterprise Software / HRMS
+- [Leave & Holiday Management](https://gpswala.com/products/leave-holiday-management) | ID: ES-24 | Status: Live | CTA: Get a Quote | Category: Enterprise Software / HRMS
+- [Payroll & Salary Management](https://gpswala.com/products/payroll-salary-management) | ID: ES-25 | Status: Live | CTA: Get a Quote | Category: Enterprise Software / HRMS
+- [Employee Expense Management](https://gpswala.com/products/employee-expense-management) | ID: ES-26 | Status: Coming Soon | CTA: Join Waitlist | Category: Enterprise Software / HRMS
+- [Employee Performance Management](https://gpswala.com/products/employee-performance-management) | ID: ES-27 | Status: Live | CTA: Get a Quote | Category: Enterprise Software / HRMS
+- [Recruitment & Onboarding](https://gpswala.com/products/recruitment-onboarding) | ID: ES-28 | Status: Live | CTA: Get a Quote | Category: Enterprise Software / HRMS
+- [Employee Training Management](https://gpswala.com/products/employee-training-management) | ID: ES-29 | Status: Coming Soon | CTA: Join Waitlist | Category: Enterprise Software / HRMS
+- [Task Management System](https://gpswala.com/products/task-management-system) | ID: ES-30 | Status: On Demand | CTA: Talk to an Expert | Category: Enterprise Software / Automation
+- [Internal Chat & Communication](https://gpswala.com/products/internal-chat-communication) | ID: ES-31 | Status: Live | CTA: Get a Quote | Category: Enterprise Software / Automation
+- [CRM & Sales Management](https://gpswala.com/products/crm-sales-management) | ID: ES-32 | Status: Live | CTA: Get a Quote | Category: Enterprise Software / Automation
+- [Workflow & Approval Automation](https://gpswala.com/products/workflow-approval-automation) | ID: ES-34 | Status: On Demand | CTA: Talk to an Expert | Category: Enterprise Software / Automation
+- [WhatsApp Business Automation](https://gpswala.com/products/whatsapp-business-automation) | ID: ES-35 | Status: Live | CTA: Get a Quote | Category: Enterprise Software / Automation
+- [MIS & Management Dashboard](https://gpswala.com/products/mis-management-dashboard) | ID: ES-38 | Status: On Demand | CTA: Talk to an Expert | Category: Enterprise Software / Integration
+- [Business Analytics & Reporting](https://gpswala.com/products/business-analytics-reporting) | ID: ES-39 | Status: On Demand | CTA: Talk to an Expert | Category: Enterprise Software / Integration
+- [GPS API Integration](https://gpswala.com/products/gps-api-integration) | ID: ES-40 | Status: Live | CTA: Get a Quote | Category: Enterprise Software / Integration
+- [Third-Party ERP Integration](https://gpswala.com/products/third-party-erp-integration) | ID: ES-41 | Status: Live | CTA: Get a Quote | Category: Enterprise Software / Integration
+- [FASTag & Fintech Integration](https://gpswala.com/products/fastag-fintech-integration) | ID: ES-42 | Status: Live | CTA: Get a Quote | Category: Enterprise Software / Integration
+- [Custom Enterprise Software Integration](https://gpswala.com/products/custom-enterprise-software-integration) | ID: ES-43 | Status: Live | CTA: Get a Quote | Category: Enterprise Software / Integration
+
+### Logistics Solutions (33)
+- [Logistics Control Tower](https://gpswala.com/solutions/logistics-control-tower) | ID: LS-01 | Status: On Demand | CTA: Talk to an Expert | Category: Logistics / Integrated
+- [End-to-End Trip Management](https://gpswala.com/solutions/end-to-end-trip-management) | ID: LS-02 | Status: On Demand | CTA: Talk to an Expert | Category: Logistics / Integrated
+- [Port-to-Plant Logistics](https://gpswala.com/solutions/port-to-plant-logistics) | ID: LS-03 | Status: On Demand | CTA: Talk to an Expert | Category: Logistics / Integrated
+- [Plant-to-Port Logistics](https://gpswala.com/solutions/plant-to-port-logistics) | ID: LS-04 | Status: On Demand | CTA: Talk to an Expert | Category: Logistics / Integrated
+- [Door-to-Door Logistics](https://gpswala.com/solutions/door-to-door-logistics) | ID: LS-05 | Status: On Demand | CTA: Talk to an Expert | Category: Logistics / Integrated
+- [100% Digital Transport Solution](https://gpswala.com/solutions/100-digital-transport-solution) | ID: LS-06 | Status: Live | CTA: Get a Quote | Category: Logistics / Integrated
+- [Multi-Vendor Transport Management](https://gpswala.com/solutions/multi-vendor-transport-management) | ID: LS-07 | Status: On Demand | CTA: Talk to an Expert | Category: Logistics / Integrated
+- [Mining Transportation Management](https://gpswala.com/solutions/mining-transportation-management) | ID: LS-08 | Status: On Demand | CTA: Talk to an Expert | Category: Logistics / Industry
+- [Container Transportation Management](https://gpswala.com/solutions/container-transportation-management) | ID: LS-09 | Status: On Demand | CTA: Talk to an Expert | Category: Logistics / Industry
+- [Bulk Cargo Transportation](https://gpswala.com/solutions/bulk-cargo-transportation) | ID: LS-10 | Status: On Demand | CTA: Talk to an Expert | Category: Logistics / Industry
+- [Hazardous Goods Transportation](https://gpswala.com/industries/hazardous-goods-transportation) | ID: LS-11 | Status: On Demand | CTA: Talk to an Expert | Category: Logistics / Industry
+- [Cold Chain Logistics](https://gpswala.com/industries/cold-chain-logistics) | ID: LS-12 | Status: On Demand | CTA: Talk to an Expert | Category: Logistics / Industry
+- [Heavy Machinery Transportation](https://gpswala.com/solutions/heavy-machinery-transportation) | ID: LS-13 | Status: On Demand | CTA: Talk to an Expert | Category: Logistics / Industry
+- [Passenger & Bus Fleet Management](https://gpswala.com/solutions/passenger-bus-fleet-management) | ID: LS-14 | Status: On Demand | CTA: Talk to an Expert | Category: Logistics / Industry
+- [Primary Transportation](https://gpswala.com/solutions/primary-transportation) | ID: LS-15 | Status: On Demand | CTA: Talk to an Expert | Category: Logistics / Distribution
+- [Secondary Transportation](https://gpswala.com/solutions/secondary-transportation) | ID: LS-16 | Status: On Demand | CTA: Talk to an Expert | Category: Logistics / Distribution
+- [Last Mile Delivery](https://gpswala.com/solutions/last-mile-delivery) | ID: LS-17 | Status: On Demand | CTA: Talk to an Expert | Category: Logistics / Distribution
+- [First Mile Pickup Management](https://gpswala.com/solutions/first-mile-pickup-management) | ID: LS-18 | Status: On Demand | CTA: Talk to an Expert | Category: Logistics / Distribution
+- [Multi-Stop Delivery Management](https://gpswala.com/solutions/multi-stop-delivery-management) | ID: LS-19 | Status: On Demand | CTA: Talk to an Expert | Category: Logistics / Distribution
+- [Digital POD & Delivery Management](https://gpswala.com/solutions/digital-pod-delivery-management) | ID: LS-20 | Status: On Demand | CTA: Talk to an Expert | Category: Logistics / Distribution
+- [Fleet Optimization](https://gpswala.com/solutions/fleet-optimization) | ID: LS-21 | Status: Live | CTA: Get a Quote | Category: Logistics / Optimization
+- [Fuel & Expense Optimization](https://gpswala.com/solutions/fuel-expense-optimization) | ID: LS-22 | Status: On Demand | CTA: Talk to an Expert | Category: Logistics / Optimization
+- [Route Planning & Optimization](https://gpswala.com/solutions/route-planning-optimization) | ID: LS-23 | Status: Live | CTA: Get a Quote | Category: Logistics / Optimization
+- [Vehicle Utilization Management](https://gpswala.com/solutions/vehicle-utilization-management) | ID: LS-24 | Status: Live | CTA: Get a Quote | Category: Logistics / Optimization
+- [Empty Running Optimization](https://gpswala.com/solutions/empty-running-optimization) | ID: LS-25 | Status: Live | CTA: Get a Quote | Category: Logistics / Optimization
+- [Preventive Maintenance Solution](https://gpswala.com/solutions/preventive-maintenance-solution) | ID: LS-26 | Status: On Demand | CTA: Talk to an Expert | Category: Logistics / Optimization
+- [Trip Profitability & Cost Control](https://gpswala.com/solutions/trip-profitability-cost-control) | ID: LS-27 | Status: On Demand | CTA: Talk to an Expert | Category: Logistics / Optimization
+- [Real-Time Supply Chain Visibility](https://gpswala.com/solutions/real-time-supply-chain-visibility) | ID: LS-28 | Status: On Demand | CTA: Talk to an Expert | Category: Logistics / Visibility
+- [ETA & Exception Management](https://gpswala.com/solutions/eta-exception-management) | ID: LS-29 | Status: On Demand | CTA: Talk to an Expert | Category: Logistics / Visibility
+- [Cargo Security & E-Lock Solution](https://gpswala.com/solutions/cargo-security-e-lock-solution) | ID: LS-30 | Status: On Demand | CTA: Talk to an Expert | Category: Logistics / Visibility
+- [Driver Safety & Behaviour Management](https://gpswala.com/solutions/driver-safety-behaviour-management) | ID: LS-31 | Status: Live | CTA: Get a Quote | Category: Logistics / Visibility
+- [Centralized Compliance Management](https://gpswala.com/solutions/centralized-compliance-management) | ID: LS-32 | Status: On Demand | CTA: Talk to an Expert | Category: Logistics / Visibility
+- [Geofence & Site Movement Management](https://gpswala.com/solutions/geofence-site-movement-management) | ID: LS-33 | Status: Live | CTA: Get a Quote | Category: Logistics / Visibility
+
+### Integrated Ecosystems (4)
+- [FleetZen](https://gpswala.com/ecosystems/fleetzen) | ID: IE-01 | Status: Live | CTA: Get a Quote | Category: Integrated Ecosystems
+- [FleetFlow](https://gpswala.com/ecosystems/fleetflow) | ID: IE-02 | Status: On Demand | CTA: Talk to an Expert | Category: Integrated Ecosystems
+- [FleetPay](https://gpswala.com/ecosystems/fleetpay) | ID: IE-03 | Status: Coming Soon | CTA: Join Waitlist | Category: Integrated Ecosystems
+- [FASTag Ecosystem](https://gpswala.com/ecosystems/fastag-ecosystem) | ID: IE-04 | Status: Live | CTA: Get a Quote | Category: Integrated Ecosystems
+
+## 5. Active Industries (41)
+- [Mining & Quarry](https://gpswala.com/industries/mining-quarry) | Priority: Primary | Ecosystem: FleetZen | Products: DRISHTI-140, CGM, Rajasthan Mining, VLTD, GPS | Journey: Mine > loading > royalty pass > transport > destination
+- [Cement](https://gpswala.com/industries/cement) | Priority: Primary | Ecosystem: FleetZen | Products: GPS, AIS-140, FASTag | Journey: Plant > loading > weighbridge > dealer > delivery
+- [Coal Transportation](https://gpswala.com/industries/coal-transportation) | Priority: Primary | Ecosystem: FleetZen | Products: GPS, applicable mining GPS, AIS-140, FASTag | Journey: Mine > stockyard > weighbridge > power plant
+- [Road Transportation Companies](https://gpswala.com/industries/road-transportation-companies) | Priority: Primary | Ecosystem: FleetZen + FleetFlow | Products: GPS, applicable VLTD, FASTag | Journey: Order > planning > trip > delivery > billing > profit
+- [Shipping Companies](https://gpswala.com/industries/shipping-companies) | Priority: Primary | Ecosystem: FleetZen | Products: GPS, E-Lock, FASTag, GPS API | Journey: Vessel > port > pickup > road > plant
+- [Container Transportation](https://gpswala.com/industries/container-transportation) | Priority: Primary | Ecosystem: FleetZen | Products: GPS, E-Lock, FASTag | Journey: Yard > pickup > transit > delivery > empty return
+- [Cold Chain Logistics](https://gpswala.com/industries/cold-chain-logistics) | Priority: Primary | Ecosystem: FleetFlow | Products: GPS, temperature sensors, IoT | Journey: Cold store > reefer > temperature monitoring > delivery
+- [Courier & Express Delivery](https://gpswala.com/industries/courier-express-delivery) | Priority: Primary | Ecosystem: FleetFlow | Products: GPS, GPS API, FASTag | Journey: Sorting hub > routes > deliveries > POD
+- [Dairy & Milk Transportation](https://gpswala.com/industries/dairy-milk-transportation) | Priority: Primary | Ecosystem: FleetFlow | Products: GPS, temperature monitoring, IoT | Journey: Village collection > tanker > dairy plant > distribution
+- [Oil & Gas](https://gpswala.com/industries/oil-gas) | Priority: Primary | Ecosystem: FleetZen | Products: AIS-140, GPS, E-Lock, IoT | Journey: Refinery > loading > safety monitoring > destination
+- [Chemical Transportation](https://gpswala.com/industries/chemical-transportation) | Priority: Primary | Ecosystem: FleetZen | Products: GPS, AIS-140, IoT, E-Lock | Journey: Chemical plant > tanker > safety monitoring > customer
+- [LPG & Industrial Gas](https://gpswala.com/industries/lpg-industrial-gas) | Priority: Primary | Ecosystem: FleetFlow | Products: GPS, AIS-140, FASTag | Journey: Gas plant > loading > transport > distributor
+- [Hazardous Goods Transportation](https://gpswala.com/industries/hazardous-goods-transportation) | Priority: Primary | Ecosystem: FleetZen | Products: DRISHTI-140, GPS, IoT, E-Lock | Journey: Loading > safety check > monitored route > delivery
+- [Industrial Waste Management](https://gpswala.com/industries/industrial-waste-management) | Priority: Primary | Ecosystem: FleetZen | Products: GPCB GPS, DRISHTI-140, GPS | Journey: Factory > collection > transport > authorized disposal
+- [Petroleum & Fuel Distribution](https://gpswala.com/industries/petroleum-fuel-distribution) | Priority: Primary | Ecosystem: FleetZen | Products: GPS, AIS-140, E-Lock, IoT | Journey: Depot > loading > transit > fuel stations
+- [Private Bus Operators](https://gpswala.com/industries/private-bus-operators) | Priority: Primary | Ecosystem: FleetFlow | Products: AIS-140 VLTD, GPS, bus tracking, FASTag | Journey: Depot > pickup > route > destination
+- [Crane & Equipment Rental](https://gpswala.com/industries/crane-equipment-rental) | Priority: Primary | Ecosystem: FleetFlow | Products: Heavy machinery GPS, crane tracking, IoT | Journey: Yard > site > engine hours > maintenance > return
+- [Steel & Metals](https://gpswala.com/industries/steel-metals) | Priority: Secondary | Ecosystem: FleetZen | Products: GPS, FASTag, AIS-140 | Journey: Plant > loading > transport > customer
+- [Stone Crusher & Aggregates](https://gpswala.com/industries/stone-crusher-aggregates) | Priority: Secondary | Ecosystem: FleetZen + FleetFlow | Products: Basic & Advanced GPS, DRISHTI-140, Gujarat Mining GPS, Rajasthan Mining GPS, VLTD/RTO, heavy machinery, crane & loader, FASTag | Journey: Quarry > crusher > loading/weighbridge > dispatch > trip > delivery > performance
+- [Construction & Infrastructure](https://gpswala.com/industries/construction-infrastructure) | Priority: Secondary | Ecosystem: FleetFlow | Products: GPS, heavy machinery, IoT | Journey: Allocation > site > working hours > return
+- [Heavy Machinery & Equipment](https://gpswala.com/industries/heavy-machinery-equipment) | Priority: Secondary | Ecosystem: FleetFlow | Products: Machinery GPS, crane tracking, IoT | Journey: Deployment > operation > performance report
+- [Individual Truck & Fleet Owners](https://gpswala.com/industries/individual-truck-fleet-owners) | Priority: Secondary | Ecosystem: FleetFlow + FASTag | Products: Basic GPS, advanced GPS, VLTD, FASTag | Journey: Start > tracking > trip report
+- [3PL Logistics](https://gpswala.com/industries/3pl-logistics) | Priority: Secondary | Ecosystem: FleetZen | Products: GPS, FASTag, GPS API | Journey: Order > dispatch > delivery > billing
+- [4PL Logistics](https://gpswala.com/industries/4pl-logistics) | Priority: Secondary | Ecosystem: FleetZen | Products: GPS API, enterprise integration | Journey: Customer > vendors > central monitoring
+- [Freight Forwarding](https://gpswala.com/industries/freight-forwarding) | Priority: Secondary | Ecosystem: FleetZen | Products: GPS, GPS API, FASTag, E-Lock & cargo security, asset tracking | Journey: Booking > vendor > pickup > port > transit > delivery/POD > reconciliation
+- [Cargo Movers](https://gpswala.com/industries/cargo-movers) | Priority: Secondary | Ecosystem: FleetZen | Products: GPS, FASTag, E-Lock | Journey: Pickup > transit > delivery
+- [Port & Terminal Operators](https://gpswala.com/industries/port-terminal-operators) | Priority: Secondary | Ecosystem: FleetZen | Products: GPS, IoT, GPS API | Journey: Gate in > yard > loading > gate out
+- [Warehousing & Distribution](https://gpswala.com/industries/warehousing-distribution) | Priority: Secondary | Ecosystem: FleetZen | Products: GPS, FASTag, IoT | Journey: Warehouse > dispatch > distribution > delivery
+- [Rail & Multimodal Logistics](https://gpswala.com/industries/rail-multimodal-logistics) | Priority: Secondary | Ecosystem: FleetZen | Products: GPS, asset tracking, GPS API | Journey: Road pickup > rail terminal > rail transit > road delivery
+- [Packers & Movers](https://gpswala.com/industries/packers-movers) | Priority: Secondary | Ecosystem: FleetFlow | Products: GPS, FASTag, E-Lock | Journey: Pickup > loading > transit > delivery
+- [FMCG](https://gpswala.com/industries/fmcg) | Priority: Secondary | Ecosystem: FleetZen | Products: GPS, FASTag, GPS API | Journey: Factory > distributor > retailer
+- [E-Commerce](https://gpswala.com/industries/e-commerce) | Priority: Secondary | Ecosystem: FleetFlow | Products: GPS, GPS API | Journey: Fulfillment > hub > customer
+- [Retail & Wholesale](https://gpswala.com/industries/retail-wholesale) | Priority: Secondary | Ecosystem: FleetFlow | Products: GPS, FASTag | Journey: Warehouse > outlets > confirmation
+- [Food & Beverage](https://gpswala.com/industries/food-beverage) | Priority: Secondary | Ecosystem: FleetFlow | Products: GPS, temperature sensors, IoT | Journey: Plant > distribution > retail
+- [Last Mile Delivery Companies](https://gpswala.com/industries/last-mile-delivery-companies) | Priority: Secondary | Ecosystem: FleetFlow | Products: GPS, GPS API | Journey: Hub > allocation > delivery
+- [Power & Energy](https://gpswala.com/industries/power-energy) | Priority: Secondary | Ecosystem: FleetZen | Products: GPS, AIS-140, heavy machinery | Journey: Source > transport > power plant
+- [Tours & Travels](https://gpswala.com/industries/tours-travels) | Priority: Secondary | Ecosystem: FleetFlow | Products: GPS, VLTD, FASTag | Journey: Pickup > route > destination
+- [School & College Transportation](https://gpswala.com/industries/school-college-transportation) | Priority: Secondary | Ecosystem: FleetFlow | Products: GPS, AIS-140, bus tracking | Journey: Pickup > school > return
+- [Taxi & Cab Operators](https://gpswala.com/industries/taxi-cab-operators) | Priority: Secondary | Ecosystem: FleetFlow | Products: GPS, applicable VLTD, FASTag | Journey: Booking > pickup > trip > drop
+- [Automobile Transportation](https://gpswala.com/industries/automobile-transportation) | Priority: Secondary | Ecosystem: FleetZen | Products: GPS, FASTag, GPS API | Journey: Plant > car carrier > dealer
+- [Pharmaceutical Logistics](https://gpswala.com/industries/pharmaceutical-logistics) | Priority: Secondary | Ecosystem: FleetZen | Products: GPS, temperature monitoring, IoT, E-Lock | Journey: Plant > controlled transport > distributor
+
+## 6. Future Industries (10)
+- Corporate Employee Transportation | Ecosystem: 
+- Car Rental Companies | Ecosystem: 
+- Public Transport Operators | Ecosystem: 
+- FCI & Food Grain Transportation | Ecosystem: 
+- Agriculture & Agro Logistics | Ecosystem: 
+- Government Departments | Ecosystem: 
+- Municipal Corporations | Ecosystem: 
+- Emergency & Ambulance Services | Ecosystem: 
+- Industrial Manufacturing | Ecosystem: 
+- Textile & Garment Logistics | Ecosystem: 

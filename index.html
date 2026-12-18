@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <title>agentgpstracking — Interactive Previews &amp; Demos</title>
+    <style>
+      :root { color-scheme: light dark; }
+      body { margin: 0; font-family: Inter, system-ui, -apple-system, "Segoe UI", sans-serif; background: #f8fafc; color: #0f172a; }
+      header { background: #8b001d; color: #fff; padding: 3rem 1.25rem; }
+      header h1 { margin: 0 0 .5rem; font-size: clamp(1.6rem, 4vw, 2.4rem); }
+      header p { margin: 0; opacity: .9; }
+      main { max-width: 960px; margin: -2rem auto 3rem; padding: 0 1.25rem; }
+      .grid { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); }
+      a.card { display: block; background: #fff; border: 1px solid #e2e8f0; border-radius: 16px; padding: 1.25rem 1.5rem; text-decoration: none; color: inherit; box-shadow: 0 8px 24px rgba(15, 23, 42, .08); transition: transform .2s ease, box-shadow .2s ease; }
+      a.card:hover, a.card:focus-visible { transform: translateY(-3px); box-shadow: 0 14px 32px rgba(139, 0, 29, .18); outline: 2px solid #8b001d; outline-offset: 2px; }
+      .card h2 { margin: 0 0 .35rem; font-size: 1.15rem; color: #8b001d; }
+      .card p { margin: 0 0 .75rem; color: #475569; font-size: .95rem; }
+      .card code { font-size: .85rem; color: #334155; }
+      footer { text-align: center; color: #64748b; font-size: .85rem; padding-bottom: 2rem; }
+      @media (prefers-color-scheme: dark) {
+        body { background: #0b1220; color: #e2e8f0; }
+        a.card { background: #111a2e; border-color: #1f2a44; }
+        .card h2 { color: #ff8fa3; }
+        .card p, .card code { color: #cbd5e1; }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>Interactive Previews &amp; Demos</h1>
+      <p>Published project previews hosted under their own subpath.</p>
+    </header>
+    <main>
+      <nav class="grid" aria-label="Published previews">
+        <a class="card" href="./gps-wala-v2/">
+          <h2>GPS WALA Marketing v2</h2>
+          <p>Complete Digital Transport &amp; Logistics Ecosystem — React + Material UI, interactive 3D and 360&deg; demos.</p>
+          <code>/gps-wala-v2/</code>
+        </a>
+      </nav>
+    </main>
+    <footer>Each project is published in its own top-level folder <code>/&lt;project-slug&gt;/</code>.</footer>
+  </body>
+</html>

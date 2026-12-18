@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="robots" content="noindex" />
+    <title>Page not found</title>
+    <script>
+      // Multi-project GitHub Pages SPA fallback. Each SPA project lives under /<slug>/.
+      var SPA_APPS = ['gps-wala-v2'];
+      (function () {
+        var l = window.location;
+        var segments = l.pathname.split('/');
+        var slug = segments[1] || '';
+        if (SPA_APPS.indexOf(slug) !== -1) {
+          var rest = '/' + segments.slice(2).join('/');
+          var search = l.search ? '&' + l.search.slice(1) : '';
+          l.replace('/' + slug + '/?p=' + encodeURIComponent(rest) + search + l.hash);
+        } else {
+          document.addEventListener('DOMContentLoaded', function () {
+            document.getElementById('fallback').hidden = false;
+          });
+        }
+      })();
+    </script>
+  </head>
+  <body style="font-family: system-ui, sans-serif; margin: 3rem; color: #0f172a">
+    <main id="fallback" hidden>
+      <h1 style="color: #8b001d">404 — Page not found</h1>
+      <p><a href="/">Back to the previews index</a></p>
+    </main>
+  </body>
+</html>

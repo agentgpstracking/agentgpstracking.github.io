@@ -1,0 +1,16 @@
+{
+  "name": "GPS WALA — Complete Digital Transport & Logistics Ecosystem",
+  "short_name": "GPS WALA",
+  "description": "Complete Digital Transport & Logistics Ecosystem Company — Vehicle Telematics, DRISHTI-140 AIS-140, Government Compliance, Transport Fintech, Enterprise Software, and Integrated Ecosystems.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#08121E",
+  "theme_color": "#8B001D",
+  "icons": [
+    {
+      "src": "./brand/favicon-32x32.png",
+      "sizes": "32x32",
+      "type": "image/png"
+    }
+  ]
+}
